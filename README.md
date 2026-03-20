@@ -11,11 +11,11 @@ Fill the screen with random pixel colors.
 
 Simple Conway neighborhood cellular automata.
 
-## multi-window
+## random-walk
 
 Create three windows and perform random walks within each.
 
-## random-walk
+## multi-window
 
 Another random-walk application, but this time the windows can be defined by the user (NxM).
 
